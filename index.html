@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Letter To God — A private prayer journal for the season you’re in</title><meta name="description" content="When words are hard to find, begin with a letter. Letter To God is a prayer journal created to help you open your heart and spend meaningful time with God."><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/style.css?v=11">
+<title>Letter To God — A private prayer journal for the season you’re in</title><meta name="description" content="When words are hard to find, begin with a letter. Letter To God is a prayer journal created to help you open your heart and spend meaningful time with God."><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/style.css?v=12">
 <meta property="og:title" content="Letter To God — A private prayer journal for the season you’re in"><meta property="og:description" content="When words are hard to find, begin with a letter. Write honestly. Pray earnestly. Stay in communion with your God."><meta property="og:image" content="https://lettertogod.mkconnect.ca/icon.png"></head>
 <body class="home">
 <div class="top"><nav><a class="brand" href="/"><img src="/icon.png" alt="">Letter To God</a><span><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></span></nav></div>
@@ -15,7 +15,7 @@
       <p class="lead">Some days, prayer comes easily. Other days, you may not know where to begin. This journal gives you space to bring it all to Him: your gratitude and joy, your worries and questions, your hopes and the moments that feel overwhelming.</p>
       <p class="close">Write honestly. Pray earnestly. Stay in communion with your God.</p>
     </div>
-    <div class="cta"><span class="pill"><span class="long">Coming soon to the App Store and Google Play</span><span class="short">Coming soon to iPhone and Android</span></span><button class="more" id="more" aria-controls="about">About</button></div>
+    <div class="cta"><span class="pill"><span class="long">Coming soon to the App Store and Google Play</span><span class="short">Coming soon</span></span><button class="share" id="share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><span class="long">Share with a friend</span><span class="short">Share</span></button><button class="more" id="more" aria-controls="about">About</button></div><p class="copied" id="copied" role="status" aria-live="polite"></p>
 
   </section>
 
@@ -69,6 +69,27 @@
   document.getElementById('more').onclick = function () { body.classList.add('about-open'); document.getElementById('shut').focus(); };
   document.getElementById('shut').onclick = function () { body.classList.remove('about-open'); document.getElementById('more').focus(); };
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') body.classList.remove('about-open'); });
+
+  // Share with a friend: the phone's share sheet where available, otherwise copy the link.
+  var shareData = {
+    title: 'Letter To God',
+    text: 'I found Letter To God, a private prayer journal. When words are hard to find, begin with a letter.',
+    url: 'https://lettertogod.mkconnect.ca/'
+  };
+  var copied = document.getElementById('copied');
+  function say(msg) { copied.textContent = msg; setTimeout(function () { copied.textContent = ''; }, 3000); }
+  document.getElementById('share').onclick = function () {
+    if (navigator.share) {
+      navigator.share(shareData).catch(function () {});
+      return;
+    }
+    var all = shareData.text + ' ' + shareData.url;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(all).then(function () { say('Link copied. Paste it in a message to a friend.'); }, function () { say(shareData.url); });
+    } else {
+      say(shareData.url);
+    }
+  };
 
   // Slideshow
   var track = document.getElementById('track');

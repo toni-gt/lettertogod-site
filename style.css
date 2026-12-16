@@ -42,6 +42,11 @@ body.home{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-
 .sent a,.about a{color:var(--gold)}
 .more,.about .shut,.pill .short{display:none}
 .cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.share{display:inline-flex;align-items:center;gap:8px;font:600 clamp(12px,1.7vh,14px)/1 -apple-system,Segoe UI,Roboto,sans-serif;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.4);padding:calc(1.3vh - 1px) 16px;border-radius:999px;cursor:pointer}
+.share:hover{background:rgba(255,255,255,.2)}
+.share svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.share .short{display:none}
+.copied{margin:1vh 0 0;min-height:1.2em;font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:var(--gold)}
 /* Slideshow */
 .show{min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .phone{padding:9px;background:#0d0d0d;border-radius:44px;box-shadow:0 24px 60px rgba(0,0,0,.5),inset 0 0 0 2px #2b2b2b}
@@ -87,6 +92,10 @@ body.home{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-
   .pill{font-size:12px;padding:8px 14px}
   .pill .long{display:none}
   .pill .short{display:inline}
+  .share{font-size:12px;padding:7px 12px}
+  .share .long{display:none}
+  .share .short{display:inline}
+  .copied{margin:.4vh 0 0;font-size:12px;min-height:0}
   .cta{justify-content:center;flex-wrap:nowrap;gap:8px}
   .more{display:inline-block;font:600 12px/1 -apple-system,Segoe UI,Roboto,sans-serif;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.4);padding:7px 14px;border-radius:999px;cursor:pointer}
   /* The full description opens as a sheet over the page, so the page itself never scrolls. */
