@@ -37,9 +37,9 @@ body.home{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-
 .stage{min-height:0;max-width:1180px;width:100%;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
 .intro img.app{width:clamp(44px,8vh,72px);height:clamp(44px,8vh,72px);border-radius:20%;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .intro h1{font-size:clamp(36px,6.8vh,62px);line-height:1.02;font-weight:600;margin:1.4vh 0 .6vh}
-.hook{font-size:clamp(19px,3.2vh,28px);font-weight:500;line-height:1.25;font-style:italic;color:var(--gold);margin:0 0 1.6vh;max-width:540px}
+.hook{font-size:clamp(19px,3.2vh,28px);font-weight:700;line-height:1.25;font-style:normal;color:var(--gold);margin:0 0 1.6vh;max-width:540px}
 .about .lead{font-size:clamp(13.5px,1.95vh,17px);line-height:1.6;opacity:.92;margin:0 0 1.2vh;max-width:540px}
-.about .close{font-size:clamp(17px,2.6vh,22px);font-weight:700;font-style:italic;margin:.4vh 0 2vh;max-width:540px}
+.about .close{font-size:clamp(17px,2.6vh,22px);font-weight:700;font-style:normal;color:var(--gold);margin:.4vh 0 2vh;max-width:540px}
 .pill{display:inline-block;font:600 clamp(12px,1.6vh,13.5px)/1 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif;color:#2A1418;background:var(--gold);padding:1.3vh 18px;border-radius:999px}
 .sent{margin:2vh 0 0;font:clamp(12px,1.7vh,15px)/1.5 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif;opacity:.85;max-width:480px}
 .sent a,.about a{color:var(--gold)}
