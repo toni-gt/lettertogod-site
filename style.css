@@ -1,20 +1,23 @@
 :root{--bg:#FBF7F2;--ink:#2A1418;--muted:#6E5A5E;--burgundy:#5A1222;--gold:#E8C766;--card:#fff;--line:#EADFD6}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Georgia,"Times New Roman",serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif}
+h1,h2,h3,.hook,.close,nav .brand{font-family:"Cormorant Garamond",Georgia,serif}
+h1,h2{font-weight:600;letter-spacing:.2px}
+h3{font-weight:700}
 header{background:linear-gradient(160deg,#8A2436,#3E0C16);color:#fff}
 .wrap{max-width:760px;margin:0 auto;padding:0 22px}
-nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;font:600 15px/1 -apple-system,Segoe UI,Roboto,sans-serif}
+nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;font:600 15px/1 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif}
 nav a{color:#fff;text-decoration:none;margin-left:18px;opacity:.9}
-nav .brand{display:flex;align-items:center;gap:10px;margin:0;opacity:1;font-size:17px}
+nav .brand{display:flex;align-items:center;gap:10px;margin:0;opacity:1;font-size:21px;font-weight:700}
 nav .brand img{width:32px;height:32px;border-radius:8px}
 .hero{padding:44px 0 56px;text-align:center}
 .hero img{width:96px;height:96px;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .hero h1{font-size:40px;margin:22px 0 8px}
 .hero p{font-size:20px;opacity:.92;margin:0 auto;max-width:520px}
-.badges{margin-top:26px;font:600 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:var(--gold)}
+.badges{margin-top:26px;font:600 15px/1.4 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif;color:var(--gold)}
 main{padding:36px 0 60px}
 h1.page{font-size:34px;margin:6px 0 4px}
-.updated{color:var(--muted);font:14px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;margin-bottom:28px}
+.updated{color:var(--muted);font:14px/1.4 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif;margin-bottom:28px}
 h2{font-size:22px;margin:34px 0 8px;color:var(--burgundy)}
 a{color:var(--burgundy)}
 ul{padding-left:22px}
@@ -23,7 +26,7 @@ ul{padding-left:22px}
 .card h3{margin:0 0 6px;font-size:18px}
 .card p{margin:0;color:var(--muted);font-size:15px}
 .note{background:#fff;border-left:4px solid var(--gold);padding:12px 16px;border-radius:8px}
-footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font:14px/1.6 -apple-system,Segoe UI,Roboto,sans-serif}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font:14px/1.6 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif}
 footer a{color:var(--muted);margin-right:16px}
 /* ---------- One-page home (fits one screen, no scrolling) ---------- */
 nav .brand{white-space:nowrap}
@@ -33,20 +36,20 @@ body.home{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-
 .home nav a{color:#fff}
 .stage{min-height:0;max-width:1180px;width:100%;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
 .intro img.app{width:clamp(44px,8vh,72px);height:clamp(44px,8vh,72px);border-radius:20%;box-shadow:0 10px 30px rgba(0,0,0,.35)}
-.intro h1{font-size:clamp(30px,5.6vh,50px);line-height:1.08;margin:1.4vh 0 .6vh}
-.hook{font-size:clamp(16px,2.7vh,23px);font-style:italic;color:var(--gold);margin:0 0 1.6vh;max-width:540px}
-.about .lead{font-size:clamp(13.5px,2vh,17.5px);line-height:1.55;opacity:.92;margin:0 0 1.2vh;max-width:540px}
-.about .close{font-size:clamp(14px,2.1vh,18px);font-weight:600;margin:.4vh 0 2vh;max-width:540px}
-.pill{display:inline-block;font:600 clamp(12px,1.7vh,14px)/1 -apple-system,Segoe UI,Roboto,sans-serif;color:#2A1418;background:var(--gold);padding:1.3vh 18px;border-radius:999px}
-.sent{margin:2vh 0 0;font:clamp(12px,1.7vh,15px)/1.5 -apple-system,Segoe UI,Roboto,sans-serif;opacity:.85;max-width:480px}
+.intro h1{font-size:clamp(36px,6.8vh,62px);line-height:1.02;font-weight:600;margin:1.4vh 0 .6vh}
+.hook{font-size:clamp(19px,3.2vh,28px);font-weight:500;line-height:1.25;font-style:italic;color:var(--gold);margin:0 0 1.6vh;max-width:540px}
+.about .lead{font-size:clamp(13.5px,1.95vh,17px);line-height:1.6;opacity:.92;margin:0 0 1.2vh;max-width:540px}
+.about .close{font-size:clamp(17px,2.6vh,22px);font-weight:700;font-style:italic;margin:.4vh 0 2vh;max-width:540px}
+.pill{display:inline-block;font:600 clamp(12px,1.7vh,14px)/1 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif;color:#2A1418;background:var(--gold);padding:1.3vh 18px;border-radius:999px}
+.sent{margin:2vh 0 0;font:clamp(12px,1.7vh,15px)/1.5 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif;opacity:.85;max-width:480px}
 .sent a,.about a{color:var(--gold)}
 .more,.about .shut,.pill .short{display:none}
 .cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.share{display:inline-flex;align-items:center;gap:8px;font:600 clamp(12px,1.7vh,14px)/1 -apple-system,Segoe UI,Roboto,sans-serif;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.4);padding:calc(1.3vh - 1px) 16px;border-radius:999px;cursor:pointer}
+.share{display:inline-flex;align-items:center;gap:8px;font:600 clamp(12px,1.7vh,14px)/1 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.4);padding:calc(1.3vh - 1px) 16px;border-radius:999px;cursor:pointer}
 .share:hover{background:rgba(255,255,255,.2)}
 .share svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .share .short{display:none}
-.copied{margin:1vh 0 0;min-height:1.2em;font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:var(--gold)}
+.copied{margin:1vh 0 0;min-height:1.2em;font:13px/1.4 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif;color:var(--gold)}
 /* Slideshow */
 .show{min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .phone{padding:9px;background:#0d0d0d;border-radius:44px;box-shadow:0 24px 60px rgba(0,0,0,.5),inset 0 0 0 2px #2b2b2b}
@@ -60,7 +63,7 @@ body.home{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-
 .dots{display:flex;gap:7px}
 .dots button{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.35);cursor:pointer;transition:all .25s}
 .dots button[aria-current="true"]{width:24px;border-radius:4px;background:var(--gold)}
-.caption{font:clamp(12px,1.7vh,14px)/1.45 -apple-system,Segoe UI,Roboto,sans-serif;opacity:.85;text-align:center;margin:.8vh 0 0;height:2.9em;max-width:360px}
+.caption{font:clamp(12px,1.7vh,14px)/1.45 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif;opacity:.85;text-align:center;margin:.8vh 0 0;height:2.9em;max-width:360px}
 /* Benefits belt */
 .belt{padding:1.2vh 0;background:rgba(0,0,0,.18);border-top:1px solid rgba(255,255,255,.1);overflow:hidden;position:relative}
 .belt:before,.belt:after{content:"";position:absolute;top:0;bottom:0;width:60px;z-index:2;pointer-events:none}
@@ -72,8 +75,8 @@ body.home{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-
 .mini{width:205px;flex:0 0 auto;display:flex;gap:11px;align-items:flex-start;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:9px 12px}
 .mini .icon{flex:0 0 auto;width:32px;height:32px;border-radius:10px;background:rgba(232,199,102,.16);display:flex;align-items:center;justify-content:center}
 .mini svg{width:17px;height:17px;stroke:var(--gold);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.mini h3{margin:0;font:600 13.5px/1.3 -apple-system,Segoe UI,Roboto,sans-serif;color:#fff}
-.mini p{margin:2px 0 0;font:12px/1.35 -apple-system,Segoe UI,Roboto,sans-serif;color:rgba(255,255,255,.75)}
+.mini h3{margin:0;font:700 17px/1.15 "Cormorant Garamond",Georgia,serif;color:#fff}
+.mini p{margin:2px 0 0;font:12px/1.35 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif;color:rgba(255,255,255,.75)}
 .home footer{border-top:0;background:rgba(0,0,0,.25);color:rgba(255,255,255,.65);padding:8px 0;font-size:12px;line-height:1.5}
 .home footer a{color:rgba(255,255,255,.8);margin-right:14px}
 .legal-short{display:none}
@@ -83,12 +86,12 @@ body.home{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-
   .home .top{padding:0 18px}
   .home nav{padding:10px 0}
   .home nav a{margin-left:12px;font-size:13.5px}
-  .home nav .brand{font-size:15px}
+  .home nav .brand{font-size:18px}
   .home nav .brand img{width:26px;height:26px}
   .stage{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);gap:1.4vh;padding:0 18px;text-align:center;align-items:stretch}
   .intro img.app{display:none}
-  .intro h1{font-size:clamp(24px,3.8vh,32px);margin:.6vh 0 .3vh}
-  .hook{font-size:clamp(14px,2.1vh,17px);margin:0 auto 1vh}
+  .intro h1{font-size:clamp(30px,4.6vh,40px);margin:.6vh 0 .3vh}
+  .hook{font-size:clamp(16px,2.5vh,21px);margin:0 auto 1vh}
   .pill{font-size:12px;padding:8px 14px}
   .pill .long{display:none}
   .pill .short{display:inline}
@@ -97,13 +100,13 @@ body.home{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-
   .share .short{display:inline}
   .copied{margin:.4vh 0 0;font-size:12px;min-height:0}
   .cta{justify-content:center;flex-wrap:nowrap;gap:8px}
-  .more{display:inline-block;font:600 12px/1 -apple-system,Segoe UI,Roboto,sans-serif;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.4);padding:7px 14px;border-radius:999px;cursor:pointer}
+  .more{display:inline-block;font:600 12px/1 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.4);padding:7px 14px;border-radius:999px;cursor:pointer}
   /* The full description opens as a sheet over the page, so the page itself never scrolls. */
   .about{display:none;position:fixed;inset:0;z-index:20;background:linear-gradient(160deg,#5A1222,#2B0810);padding:64px 24px 24px;text-align:left;overflow-y:auto}
   .about-open .about{display:block}
   .about .shut{display:block;position:absolute;top:14px;right:16px;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:20px;cursor:pointer}
   .about .lead{font-size:17px}
-  .about .close{font-size:17px}
+  .about .close{font-size:21px}
   .about .sent{font-size:15px;margin-top:18px}
   .track{width:clamp(130px,calc((100dvh - 375px) * 0.4614),78vw);border-radius:28px}
   .phone{border-radius:34px;padding:7px}
