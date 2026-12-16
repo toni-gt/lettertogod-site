@@ -25,3 +25,6 @@ ul{padding-left:22px}
 .note{background:#fff;border-left:4px solid var(--gold);padding:12px 16px;border-radius:8px}
 footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font:14px/1.6 -apple-system,Segoe UI,Roboto,sans-serif}
 footer a{color:var(--muted);margin-right:16px}
+.screens{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 16px;margin:8px -2px 8px;-webkit-overflow-scrolling:touch}
+.screens img{flex:0 0 auto;width:220px;height:auto;border-radius:18px;scroll-snap-align:start;box-shadow:0 8px 24px rgba(42,20,24,.18)}
+.feature-note{color:var(--muted);font-size:15px;margin-top:4px}
