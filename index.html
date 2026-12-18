@@ -1,5 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Letter To God — A private prayer journal for the season you’re in</title><meta name="description" content="When words are hard to find, begin with a letter. Letter To God is a prayer journal created to help you open your heart and spend meaningful time with God."><link rel="icon" href="/favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap"><link rel="stylesheet" href="/style.css?v=14">
+<meta name="apple-itunes-app" content="app-id=6847292762"><script src="/links.js"></script>
 <meta property="og:title" content="Letter To God — A private prayer journal for the season you’re in"><meta property="og:description" content="When words are hard to find, begin with a letter. Write honestly. Pray earnestly. Stay close to God."><meta property="og:image" content="https://lettertogodapp.com/icon.png"></head>
 <body class="home">
 <div class="top"><nav><a class="brand" href="/"><img src="/icon.png" alt="">Letter To God</a><span><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></span></nav></div>
@@ -15,7 +16,7 @@
       <p class="lead">Some days, prayer comes easily. Other days, you may not know where to begin. This journal gives you space to bring it all to Him: your gratitude and joy, your worries and questions, your hopes and the moments that feel overwhelming.</p>
       <p class="close">Write honestly. Pray earnestly. Stay close to God.</p>
     </div>
-    <div class="cta"><a class="pill" href="https://apps.apple.com/app/letter-to-god-prayer-journal/id6847292762"><span class="long">Download on the App Store · Android coming soon</span><span class="short">Get it on the App Store</span></a><button class="share" id="share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><span class="long">Share with a friend</span><span class="short">Share</span></button><button class="more" id="more" aria-controls="about">About</button></div><p class="copied" id="copied" role="status" aria-live="polite"></p>
+    <div class="cta"><span class="stores"><a class="badge ios" href="https://apps.apple.com/app/letter-to-god-prayer-journal/id6847292762" aria-label="Download on the App Store"><img src="/badges/app-store.svg" alt="Download on the App Store"></a><a class="badge play soon" href="https://play.google.com/store/apps/details?id=com.tonicapitalinc.lettertogod" aria-label="Google Play, coming soon"><img src="/badges/google-play.svg" alt="Get it on Google Play"><span class="tag">Coming soon</span></a></span><button class="share" id="share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><span class="long">Share with a friend</span><span class="short">Share</span></button><button class="more" id="more" aria-controls="about">About</button></div><div class="qr"><img src="/badges/qr.svg" alt="QR code to download Letter To God"><span>On your computer? Scan with your phone to get the app.</span></div><p class="copied" id="copied" role="status" aria-live="polite"></p>
 
   </section>
 
@@ -50,7 +51,7 @@
   </div>
 </section>
 
-<footer><div class="top"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="/support/">Support</a><br><span class="legal-long">© 2026 Toni Capital Inc. Letter To God is an operating name of Toni Capital Inc., a Canadian federal corporation, Toronto (North York), Ontario.</span><span class="legal-short">© 2026 Toni Capital Inc.</span></div></footer>
+<footer><div class="top"><span class="foot-stores"><a href="https://apps.apple.com/app/letter-to-god-prayer-journal/id6847292762"><img src="/badges/app-store.svg" alt="Download on the App Store"></a><a class="play soon" href="https://play.google.com/store/apps/details?id=com.tonicapitalinc.lettertogod"><img src="/badges/google-play.svg" alt="Get it on Google Play"></a></span><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="/support/">Support</a><br><span class="legal-long">© 2026 Toni Capital Inc. Letter To God is an operating name of Toni Capital Inc., a Canadian federal corporation, Toronto (North York), Ontario.</span><span class="legal-short">© 2026 Toni Capital Inc.</span></div></footer>
 
 <script>
 (function () {
@@ -134,5 +135,19 @@
   mark(0);
   restart();
 })();
+</script>
+<script>
+  // Store badges: on an iPhone show the App Store, on Android show Google Play; computers see both plus a QR code.
+  (function () {
+    var ua = navigator.userAgent || '';
+    var iOS = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document);
+    var android = /Android/i.test(ua);
+    document.documentElement.className += iOS ? ' is-ios' : android ? ' is-android' : ' is-desktop';
+    var live = window.LTG && LTG.playLive;
+    document.querySelectorAll('.play').forEach(function (a) {
+      if (live) { a.classList.remove('soon'); var t = a.querySelector('.tag'); if (t) t.remove(); }
+      else a.addEventListener('click', function (e) { e.preventDefault(); });
+    });
+  })();
 </script>
 </body></html>
