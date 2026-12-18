@@ -1,10 +1,10 @@
-:root{--bg:#FBF7F2;--ink:#2A1418;--muted:#6E5A5E;--burgundy:#5A1222;--gold:#E8C766;--card:#fff;--line:#EADFD6}
+:root{--bg:#FBF7F2;--ink:#14201F;--muted:#5C6B69;--brand:#1B2928;--gold:#E8C766;--card:#fff;--line:#EADFD6}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif}
 h1,h2,h3,.hook,.close,nav .brand{font-family:"Cormorant Garamond",Georgia,serif}
 h1,h2{font-weight:600;letter-spacing:.2px}
 h3{font-weight:700}
-header{background:linear-gradient(160deg,#8A2436,#3E0C16);color:#fff}
+header{background:linear-gradient(160deg,#2C403E,#0E1716);color:#fff}
 .wrap{max-width:760px;margin:0 auto;padding:0 22px}
 nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;font:600 15px/1 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif}
 nav a{color:#fff;text-decoration:none;margin-left:18px;opacity:.9}
@@ -18,8 +18,8 @@ nav .brand img{width:32px;height:32px;border-radius:8px}
 main{padding:36px 0 60px}
 h1.page{font-size:34px;margin:6px 0 4px}
 .updated{color:var(--muted);font:14px/1.4 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif;margin-bottom:28px}
-h2{font-size:22px;margin:34px 0 8px;color:var(--burgundy)}
-a{color:var(--burgundy)}
+h2{font-size:22px;margin:34px 0 8px;color:var(--brand)}
+a{color:var(--brand)}
 ul{padding-left:22px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:8px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
@@ -30,7 +30,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
 footer a{color:var(--muted);margin-right:16px}
 /* ---------- One-page home (fits one screen, no scrolling) ---------- */
 nav .brand{white-space:nowrap}
-body.home{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;background:linear-gradient(160deg,#8A2436 0%,#5A1222 55%,#3E0C16 100%);color:#fff}
+body.home{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;background:linear-gradient(160deg,#2C403E 0%,#1B2928 55%,#0E1716 100%);color:#fff}
 .home .top{max-width:1180px;width:100%;margin:0 auto;padding:0 28px}
 .home nav{padding:12px 0}
 .home nav a{color:#fff}
@@ -40,7 +40,7 @@ body.home{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-
 .hook{font-size:clamp(19px,3.2vh,28px);font-weight:700;line-height:1.25;font-style:normal;color:var(--gold);margin:0 0 1.6vh;max-width:540px}
 .about .lead{font-size:clamp(13.5px,1.95vh,17px);line-height:1.6;opacity:.92;margin:0 0 1.2vh;max-width:540px}
 .about .close{font-size:clamp(17px,2.6vh,22px);font-weight:700;font-style:normal;color:var(--gold);margin:.4vh 0 2vh;max-width:540px}
-.pill{display:inline-block;font:600 clamp(12px,1.6vh,13.5px)/1 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif;color:#2A1418;background:var(--gold);padding:1.3vh 18px;border-radius:999px}
+.pill{display:inline-block;text-decoration:none;font:600 clamp(12px,1.6vh,13.5px)/1 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif;color:#14201F;background:var(--gold);padding:1.3vh 18px;border-radius:999px}
 .sent{margin:2vh 0 0;font:clamp(12px,1.7vh,15px)/1.5 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif;opacity:.85;max-width:480px}
 .sent a,.about a{color:var(--gold)}
 .more,.about .shut,.pill .short{display:none}
@@ -68,8 +68,8 @@ body.home{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-
 /* Benefits belt */
 .belt{padding:1.2vh 0;background:rgba(0,0,0,.18);border-top:1px solid rgba(255,255,255,.1);overflow:hidden;position:relative}
 .belt:before,.belt:after{content:"";position:absolute;top:0;bottom:0;width:60px;z-index:2;pointer-events:none}
-.belt:before{left:0;background:linear-gradient(90deg,#3f0d17,transparent)}
-.belt:after{right:0;background:linear-gradient(270deg,#3f0d17,transparent)}
+.belt:before{left:0;background:linear-gradient(90deg,#0F1918,transparent)}
+.belt:after{right:0;background:linear-gradient(270deg,#0F1918,transparent)}
 .lane{display:flex;gap:12px;width:max-content;animation:belt 45s linear infinite;padding:0 12px}
 .belt:hover .lane,.belt:focus-within .lane{animation-play-state:paused}
 @keyframes belt{to{transform:translateX(-50%)}}
@@ -103,7 +103,7 @@ body.home{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-
   .cta{justify-content:center;flex-wrap:nowrap;gap:8px}
   .more{display:inline-block;font:600 12px/1 "DM Sans",-apple-system,Segoe UI,Roboto,sans-serif;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.4);padding:7px 14px;border-radius:999px;cursor:pointer}
   /* The full description opens as a sheet over the page, so the page itself never scrolls. */
-  .about{display:none;position:fixed;inset:0;z-index:20;background:linear-gradient(160deg,#5A1222,#2B0810);padding:64px 24px 24px;text-align:left;overflow-y:auto}
+  .about{display:none;position:fixed;inset:0;z-index:20;background:linear-gradient(160deg,#1B2928,#0B1312);padding:64px 24px 24px;text-align:left;overflow-y:auto}
   .about-open .about{display:block}
   .about .shut{display:block;position:absolute;top:14px;right:16px;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:20px;cursor:pointer}
   .about .lead{font-size:17px}
